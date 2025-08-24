@@ -1,6 +1,7 @@
 package com.rs.library.repository;
 
 import com.rs.library.model.Book;
+import com.rs.library.model.Genre;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -22,6 +23,10 @@ public class LibraryRepository implements Repository {
 
     private LibraryRepository() {
         storage = new ConcurrentHashMap<>();
+
+        // ✅ Добавим тестовые данные при старте
+        save(new Book("The Lord of the Rings", "J.R.R. Tolkien", Genre.FANTASY));
+        save(new Book("Clean Code", "Robert C. Martin", Genre.PROGRAMMING));
     }
 
     /**

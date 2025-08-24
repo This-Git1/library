@@ -1,0 +1,62 @@
+/* Основные стили */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4fff4; /* светло-зелёный фон */
+    color: #033d00; /* тёмно-зелёный текст */
+}
+
+/* Основные стили */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4fff4; /* светло-зелёный фон */
+    color: #033d00; /* тёмно-зелёный текст */
+}
+
+h1, h2 {
+    text-align: center;
+    color: #006400; /* насыщенный зелёный */
+}
+
+.section {
+    border: 2px solid #008000; /* зелёная граница */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #f4fff4; /* светлый зеленый фон секции */
+    box-shadow: 2px 2px 8px rgba(0, 128, 0, 0.2);
+}
+
+input, select, button {
+    margin: 8px 0;
+    padding: 8px;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid #008000;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #008000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #004d00;
+}
+
+pre {
+    background: #f4fff4;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #008000;
+    overflow-x: auto;
+}

@@ -7,5 +7,6 @@ public enum Genre {
     SCIENCE_FICTION,// научная фантастика
     DETECTIVE,      // детектив
     NON_FICTION,
-    UNKNOWN
+    UNKNOWN,
+    PROGRAMMING
 }
