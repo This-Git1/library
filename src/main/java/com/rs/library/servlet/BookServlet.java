@@ -16,13 +16,6 @@ import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.io.InputStream;
 
-/**
- * GET /library/books → получить список всех книг
- * GET /library/books/{id} → получить книгу по id
- * POST /library/books → добавить книгу
- * DELETE /library/books/{id} → удалить книгу
- */
-
 @WebServlet(urlPatterns = {"/library/books/*"})
 public class BookServlet extends HttpServlet {
     private LibraryController controller;

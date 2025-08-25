@@ -1,7 +1,8 @@
-# Library Project 📚
+# Library Project
 
 Простое Java-приложение для управления коллекцией книг через HTTP API.  
 Позволяет добавлять, просматривать и удалять книги.
+Приложение разворачивается на **Apache Tomcat 11.0.10** и использует `jakarta.servlet-api`.
 
 ---
 
@@ -9,8 +10,15 @@
 - Java 17
 - Maven
 - Jackson (JSON)
--  Servlet (jakarta)
+- Jakarta Servlet API
+- Apache Tomcat 11.0.10
 - HTTP API
+
+---
+
+## Основные зависимости (Maven)
+- `jakarta.servlet-api`
+- `com.fasterxml.jackson.core:jackson-databind`
 
 ---
 
