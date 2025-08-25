@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library</title>
+  <!-- Подключаем внешний CSS -->
+  <link rel="stylesheet" href="library.css">
+</head>
+<body>
+<h1>Library App</h1>
+
+<!-- GET all books -->
+<div class="section">
+  <h2>Get All Books</h2>
+  <button onclick="getAllBooks()">Show All Books</button>
+  <pre id="allBooks"></pre>
+</div>
+
+<!-- GET book by ID -->
+<div class="section">
+  <h2>Get Book by ID</h2>
+  <input type="number" id="getBookId" placeholder="Enter Book ID">
+  <button onclick="getBookById()">Get Book</button>
+  <pre id="bookById"></pre>
+</div>
+
+<!-- POST add book -->
+<div class="section">
+  <h2>Add Book</h2>
+  <input type="text" id="addTitle" placeholder="Title">
+  <input type="text" id="addAuthor" placeholder="Author">
+  <select id="addGenre">
+    <option value="FICTION">Fiction</option>
+    <option value="NONFICTION">Non-fiction</option>
+    <option value="SCIENCE">Science</option>
+    <option value="HISTORY">History</option>
+    <option value="UNKNOWN" selected>Unknown</option>
+  </select>
+  <button onclick="addBook()">Add Book</button>
+  <pre id="addResult"></pre>
+</div>
+
+<!-- DELETE book by ID -->
+<div class="section">
+  <h2>Delete Book by ID</h2>
+  <input type="number" id="deleteBookId" placeholder="Enter Book ID">
+  <button onclick="deleteBook()">Delete Book</button>
+  <pre id="deleteResult"></pre>
+</div>
+
+<!-- Подключение JS с функционалом -->
+<script type="module">
+  import { getAllBooks, getBookById, addBook, deleteBook } from './library.js';
+
+  window.getAllBooks = getAllBooks;
+  window.getBookById = getBookById;
+  window.addBook = addBook;
+  window.deleteBook = deleteBook;
+</script>
+</body>
+</html>
+
+
