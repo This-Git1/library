@@ -2,11 +2,12 @@ package com.rs.library.controller;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.rs.library.dto.BookRequestDTO;
 import com.rs.library.model.Book;
 import com.rs.library.service.LibraryService;
 
 import java.util.Map;
-
+// TODO
 public class LibraryController {
     private final LibraryService service;
     private final ObjectMapper mapper;
@@ -17,6 +18,7 @@ public class LibraryController {
     }
 
     public String handleGet(String pathInfo) {
+
         try {
             if (pathInfo == null || "/".equals(pathInfo)) {
                 return mapper.writeValueAsString(service.getAllBooks());
@@ -35,6 +37,29 @@ public class LibraryController {
         } catch (Exception e) {
             return error("Internal server error: " + e.getMessage());
         }
+    }
+
+    public String handlePost(BookRequestDTO requestDTO) {
+
+        if (requestDTO == null) {
+            return error("Invalid request");
+        } else {
+            service.addBook(requestDTO);
+        }
+        return "book added";
+    }
+
+    public String handleDelete(String pathInfo) {
+        if (pathInfo.startsWith("/") && pathInfo.length() > 1) {
+            int id = Integer.parseInt(pathInfo.substring(1));
+            System.out.println(id + pathInfo);
+
+            boolean result = service.removeBook(id);
+            if (result) {
+                return "book removed";
+            }
+        }
+        return error("Book not found");
     }
 
 

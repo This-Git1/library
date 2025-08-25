@@ -1,5 +1,6 @@
 package com.rs.library.service;
 
+import com.rs.library.dto.BookRequestDTO;
 import com.rs.library.model.Book;
 import com.rs.library.repository.Repository;
 
@@ -14,8 +15,13 @@ public class LibraryService implements IService {
 
 
     @Override
-    public void addBook(Book book) {
-        repository.save(book);
+    public void addBook(BookRequestDTO bookDTO) {
+        repository.save(
+                new Book(
+                        bookDTO.title(),
+                        bookDTO.author(),
+                        bookDTO.genre()
+                ));
     }
 
     @Override

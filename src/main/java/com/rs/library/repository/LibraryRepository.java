@@ -24,7 +24,7 @@ public class LibraryRepository implements Repository {
     private LibraryRepository() {
         storage = new ConcurrentHashMap<>();
 
-        // ✅ Добавим тестовые данные при старте
+        // Добавим тестовые данные при старте
         save(new Book("The Lord of the Rings", "J.R.R. Tolkien", Genre.FANTASY));
         save(new Book("Clean Code", "Robert C. Martin", Genre.PROGRAMMING));
     }
@@ -53,9 +53,6 @@ public class LibraryRepository implements Repository {
      */
     @Override
     public Book save(Book book) {
-        if (book == null) {
-            throw new IllegalArgumentException("Book cannot be null");
-        }
         storage.put(book.getId(), book);
         return book;
     }

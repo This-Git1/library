@@ -4,59 +4,66 @@ body {
     max-width: 900px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #f4fff4; /* светло-зелёный фон */
-    color: #033d00; /* тёмно-зелёный текст */
+    background-color: #fafafa; /* светлый нейтральный фон */
+    color: #333; /* тёмно-серый текст */
+    line-height: 1.6;
 }
 
-/* Основные стили */
-body {
-    font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 20px;
-    background-color: #f4fff4; /* светло-зелёный фон */
-    color: #033d00; /* тёмно-зелёный текст */
-}
-
+/* Заголовки */
 h1, h2 {
     text-align: center;
-    color: #006400; /* насыщенный зелёный */
+    color: #222; /* почти чёрный */
+    margin-bottom: 20px;
 }
 
+/* Секции */
 .section {
-    border: 2px solid #008000; /* зелёная граница */
+    border: 1px solid #ddd; /* светло-серая граница */
     padding: 20px;
     margin-bottom: 20px;
     border-radius: 10px;
-    background-color: #f4fff4; /* светлый зеленый фон секции */
-    box-shadow: 2px 2px 8px rgba(0, 128, 0, 0.2);
+    background-color: #fff; /* белый фон секции */
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.05); /* мягкая тень */
 }
 
-input, select, button {
+/* Поля ввода и селекты */
+input, select {
     margin: 8px 0;
     padding: 8px;
     width: 100%;
     max-width: 300px;
-    border: 1px solid #008000;
+    border: 1px solid #ccc;
     border-radius: 5px;
+    transition: 0.2s;
 }
 
+input:focus, select:focus {
+    border-color: #008000; /* акцент при фокусе */
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 128, 0, 0.3);
+}
+
+/* Кнопки (зелёный акцент) */
 button {
     background-color: #008000;
     color: white;
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
 }
 
 button:hover {
-    background-color: #004d00;
+    background-color: #006400;
 }
 
+/* Кодовые блоки */
 pre {
-    background: #f4fff4;
+    background: #f8f8f8;
     padding: 10px;
     border-radius: 6px;
-    border: 1px solid #008000;
+    border: 1px solid #ddd;
     overflow-x: auto;
 }
